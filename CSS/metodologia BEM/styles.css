@@ -1,0 +1,21 @@
+.lista{
+    border: 2px solid #666;
+}
+
+.lista__item{
+    margin: 10px 0;
+    list-style: circle;
+}
+.item--maligno{
+    color: red;
+}
+
+.item--importante{
+    color: blue;
+}
+
+.lista--vieja{
+    background-color: #666;
+    opacity: 0.9;
+}
+

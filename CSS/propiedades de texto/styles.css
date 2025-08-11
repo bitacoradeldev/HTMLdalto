@@ -1,0 +1,14 @@
+p {
+    color: red;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 900;
+    font-style: none;
+}
+h1 {
+    text-align: center;
+}
+span{
+    text-decoration: underline line-through;
+    color: blue;
+}

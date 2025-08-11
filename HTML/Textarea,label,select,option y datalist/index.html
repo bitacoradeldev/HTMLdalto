@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>textarea,label,select,datalist y option</title>
+</head>
+<body>
+    <form>
+        <h2>Formulario de Contacto</h2>
+        <!-- Simple Inputs -->
+        <fieldset>
+            <legend>Informacion basica</legend>
+            <div class="form_input">
+                <label for="nombres">Nombres:</label>
+                <input type="text" placeholder="Juan Pérez" id="nombres">
+            </div>
+            <div class="form_input">
+                <label for="email">Email:</label>
+                <input type="email" placeholder="example@gmail.com" id="email">
+            </div>
+            <div class="form_input">
+                <label for="text">Asunto:</label>
+                <input type="text" placeholder="Consultoria" id="text">
+            </div>
+        </fieldset>
+
+        <!-- Select & option -->
+        <div class="form_input">
+            <label>
+                Tipo de usuario:
+                <select name="type-of-user">
+                    <option value="user1">seguidor/a</option>
+                    <option value="user2">empresa</option>
+                    <option value="user3">otros</option>
+                </select>
+            </label>
+        </div>
+
+        <!-- Datalist & Option -->
+        <div class="form_input">
+            <label>
+                Referente:
+                <input list="referente" name="referente">
+                <datalist id="referente" name="type-of-user">
+                    <option value="Paw Patrol">Una patrulla de perros</option>
+                    <option value="Gugulu">Una empresa</option>
+                    <option value="Pablo Escobar">Un amigo</option>
+                </datalist>
+            </label>
+        </div>
+
+        <!-- Alternativa <label> sin FOR + TEXTAREA -->
+        <div class="form_input">
+            <label>
+                Mensaje:
+                <textarea rows="6" placeholder="Escribe tu mensaje aquí..."></textarea>
+            </label>
+        </div>
+
+        <div class="terminos">
+            <label for="terminos"><input type="checkbox" id="terminos">Acepto los <a href="terms.html" target=_blank>terminos y condiciones.</a>
+            </label>
+        </div>
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

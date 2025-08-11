@@ -1,0 +1,28 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+    
+}
+
+.flexbox{
+    display: flex;
+    flex-direction: row;
+}
+
+.flex-item{
+    width: 270px;
+    background-color: #911;
+    margin: 10px;
+    font-size: 40px;
+    color: #fff;
+    text-align: center;
+}
+
+.flex-item:first-child{
+    background-color: #f77;
+
+}
+
+.flex-item:last-child{
+    background-color: #000;
+}

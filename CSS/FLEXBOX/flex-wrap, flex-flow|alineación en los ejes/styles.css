@@ -1,0 +1,53 @@
+div, body{
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+.flexbox{
+    display: flex;
+    /*  
+        flex-wrap
+            :wrap (los elementos se ajustan en varias lineas si es necesario)
+            :nowrap (los elementos permanacen en una sola linea cuando no caben en el contenedor. Valor por defecto)
+            :wrap-reverse (similar a wrap pero las lineas se organizan en orden inverso)
+        */
+    
+        /* flex-flow:
+        Shorthand(atajo) que combina flex-direction + flex-wrap en una solo.*/
+
+    flex-flow: row wrap;
+    border: 2px solid #000;
+    margin: 20px;
+
+    /* Alineación en los ejes:
+    la alineación se controla principalmente con tres propiedades: justify-content, align-items y align-self. Estas te permiten alinear elementos tanto en el eje principal como en el eje cruzado.
+
+    start: Elementos alineados al inicio del contenedor
+    end: Elementos alineados al final del contenedor
+    center: Elementos alineados al centro del contenedor
+    space-between: Espacio igual entre los elementos
+    space-around: Espacio igual alrededor de cada elemento
+    space-evenly: Espacio exactamente igual entre todos los elementos y los bordes del contenedor*/
+    justify-content: end;
+    
+}
+
+.flex-item{
+    background-color: #800;
+    color: #fff;
+    font-size: 40px;
+    text-align: center;
+    width: 100px; 
+    height: 360px;
+    align-content: center;
+}
+
+.--2{
+    background-color: aqua;
+    align-content: space-around;
+}
+
+.--3{
+    background-color:#000;
+}

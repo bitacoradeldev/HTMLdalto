@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+}
+
+.box {
+    width: 300px;
+    margin: auto;
+    margin-top: 50px;
+    background: #c2c3c4;
+    box-shadow: 0 0 40px 0 #0007;
+    padding: 20px;
+    padding-top: 10px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    color: #252525;
+    text-align: center;
+    
+}
+
+h1 {
+    font-weight: 15px;
+    letter-spacing: 1px;
+    color: #999;
+    font-size: 30px;
+    margin: 5px;
+    
+}
+
+p {
+    list-style: none;
+    text-align: justify;
+    line-height: 1.4;
+    font-size: 13;
+    text-shadow: 0 0 4px #6eb060;
+}
+
+img {
+    width: 200px;
+    filter: drop-shadow(0 0 10px #000);
+}
